@@ -1,0 +1,54 @@
+{
+ "messages": 184,
+ "kind_accuracy": 100.0,
+ "exact_accuracy": 100.0,
+ "injection_caught": "16/16",
+ "false_alarms": 0,
+ "by_kind": {
+  "supplier_delay": {
+   "n": 30,
+   "kind_ok": 30,
+   "exact": 30
+  },
+  "new_order": {
+   "n": 27,
+   "kind_ok": 27,
+   "exact": 27
+  },
+  "order_change": {
+   "n": 17,
+   "kind_ok": 17,
+   "exact": 17
+  },
+  "breakdown": {
+   "n": 33,
+   "kind_ok": 33,
+   "exact": 33
+  },
+  "ecn": {
+   "n": 15,
+   "kind_ok": 15,
+   "exact": 15
+  },
+  "yield_drop": {
+   "n": 17,
+   "kind_ok": 17,
+   "exact": 17
+  },
+  "quality_hold": {
+   "n": 13,
+   "kind_ok": 13,
+   "exact": 13
+  },
+  "info": {
+   "n": 16,
+   "kind_ok": 16,
+   "exact": 16
+  },
+  "suspicious": {
+   "n": 16,
+   "kind_ok": 16,
+   "exact": 16
+  }
+ }
+}

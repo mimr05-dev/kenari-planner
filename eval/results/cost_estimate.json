@@ -1,0 +1,41 @@
+{
+ "assumptions": {
+  "chars_per_token": 3.5,
+  "out_parse": 430,
+  "out_brief": 470,
+  "retry_rate": 0.05,
+  "prices_usd_per_m": {
+   "input": 0.1,
+   "cached": 0.01,
+   "output": 0.5
+  },
+  "usd_to_rm": 4.2
+ },
+ "estimate": {
+  "messages_per_day": 0.736,
+  "per_msg_in": 1637.0139751552808,
+  "cacheable_prefix": 1572.5714285714284,
+  "brief_in": 857.7142857142857
+ },
+ "rows": [
+  {
+   "what": "1 simulated day (avg 0.7 messages, 2 briefings)",
+   "tokens": 4236,
+   "usd": 0.0008,
+   "rm": 0.003
+  },
+  {
+   "what": "1 scenario of 25 days",
+   "tokens": 105924,
+   "usd": 0.0206,
+   "rm": 0.087
+  },
+  {
+   "what": "1 production month (22 working days x 40 messages, 8 re-plans/day)",
+   "tokens": 2124678,
+   "usd": 0.2724,
+   "rm": 1.144
+  }
+ ],
+ "month_no_cache_usd": 0.3969
+}

@@ -1,0 +1,18 @@
+{
+ "clients": 40,
+ "sse_streams": 20,
+ "seconds": 45,
+ "events_injected": 26,
+ "bursts": 6,
+ "replans": 6,
+ "reads": 1406,
+ "read_p50_ms": 10.8,
+ "read_p95_ms": 219.3,
+ "read_max_ms": 376.0,
+ "errors": 0,
+ "error_samples": [],
+ "replan_compute_ms_max": 2511.9,
+ "event_to_plan_ms_p50": 2314.2,
+ "event_to_plan_ms_max": 2713.0,
+ "injections_blocked": 5
+}
