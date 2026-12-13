@@ -10,7 +10,11 @@ The optimisation is plain code. The AI (OpenAI `gpt-6-luna` through **LangChain*
 
 ## Demo video
 
-VIDEO_GOES_HERE
+
+
+https://github.com/user-attachments/assets/d64fe9f5-5c2c-4fb0-a13b-4cc936030247
+
+
 
 A 2.5-minute walk-through: roles, the daily plan and approvals, submitting a day, a machine breakdown injected mid-day, a hostile message being blocked, the job queue, material needs and the system page.
 
