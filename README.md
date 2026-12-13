@@ -8,6 +8,12 @@ The optimisation is plain code. The AI (OpenAI `gpt-6-luna` through **LangChain*
 
 **Results on 10 scenarios (2 practice + 8 we generated):** total cost RM 335,084 against the baseline client's RM 568,591, which is **41% lower**. On-time delivery is 74% against 43%. The longest re-plan took 3.0 s. Details are in `docs/evaluation_report.md`.
 
+## Demo video
+
+VIDEO_GOES_HERE
+
+A 2.5-minute walk-through: roles, the daily plan and approvals, submitting a day, a machine breakdown injected mid-day, a hostile message being blocked, the job queue, material needs and the system page.
+
 ## Folder map
 
 ```
@@ -108,6 +114,5 @@ python app\server.py
 Then run `start_planner.bat` (uses the AI reader if the key is set) and `start_web.bat`. For a faster screen on the day you can build it once: `cd web`, `npm run build`, then `node .output\server\index.mjs` instead of `start_web.bat`. If nobody submits before the day ends, the planner sends the plan without unapproved items (`KPLAN_DEADLINE_POLICY=drop_unapproved`). Use `approve_all` if you want it to send everything.
 
 ## Still to do by you
-- Real-key AI run done (see `docs/evaluation_report.md`, section "AI reader"). After changing the prompt, re-run `python eval\hard_check.py ai` and update that section.
-- Record the demo and run the live test day.
-- Push to GitHub (`mimr05-dev`) if the course asks for a repo. `.env`, `data/` and `web/node_modules` are git-ignored.
+- Run the live test day (see above).
+- If you change the message prompt, re-run `python eval\hard_check.py ai` and update the "AI reader" section of `docs/evaluation_report.md`.
